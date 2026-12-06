@@ -253,8 +253,54 @@ header{transition:box-shadow .3s}header.sc{box-shadow:0 6px 24px rgba(168,94,112
 @keyframes bump{40%{transform:scale(1.4)}}
 }
 </style>
+<style id="premium">
+:root{--gold:#b8935a;--gold-d:#8a6a38}
+::selection{background:#f3c9d2;color:#4a3639}
+html{scrollbar-color:#d99da9 #fffaf7}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.045;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{text-wrap:balance}
+.head h2,.intro h2,.contact h2{font-weight:500;letter-spacing:-.01em}
+.intro h2{font-size:clamp(36px,5vw,60px);font-style:italic}
+.head p,.intro p{font-size:17px}
+.sec{padding-block:104px}
+header{border-bottom:1px solid rgba(184,147,90,.4)}
+nav{font-size:13px;letter-spacing:.1em;text-transform:uppercase;gap:30px}
+.btn{font-size:13px;letter-spacing:.14em;text-transform:uppercase;border-radius:0;padding:15px 30px}
+.btn:hover{box-shadow:0 12px 24px -10px rgba(94,48,64,.45)}
+.row .btn{font-size:12px;letter-spacing:.1em;padding:12px 8px}
+.slide.light h1{letter-spacing:-.015em}
+.arches .a1,.photo{outline:1px solid rgba(184,147,90,.75);outline-offset:12px}
+.chip{border:0;border-left:2px solid var(--gold);box-shadow:0 18px 38px -16px rgba(94,48,64,.45)}
+.facts{border-top-color:rgba(184,147,90,.55)}
+.product{border:0;box-shadow:0 1px 0 var(--line),0 24px 44px -28px rgba(94,48,64,.35)}
+.product:hover{box-shadow:0 1px 0 var(--gold),0 30px 54px -26px rgba(94,48,64,.45)}
+.pimg img{filter:saturate(1.06) contrast(1.03)}
+.cat{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d)}
+.product h3{font-size:27px;font-weight:500}
+.price{display:block;font-size:28px;position:relative;padding-top:14px;margin:12px 0}
+.price::before{content:"";position:absolute;top:0;left:0;width:34px;height:1px;background:var(--gold)}
+footer{background:#4a2c36;border-top:3px double var(--gold)}
+footer strong{letter-spacing:.35em;font-size:32px}
+.cinta{overflow:hidden;background:#5e3040;color:#f6e7d0;padding:15px 0;border-block:1px solid var(--gold)}
+.cinta-in{display:flex;align-items:center;gap:34px;width:max-content}
+.cinta span{font:italic 500 22px var(--serif);white-space:nowrap}
+.cinta i{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex-shrink:0}
+#telon{position:fixed;inset:0;z-index:300;background:var(--cream);display:grid;place-items:center;pointer-events:none;visibility:hidden}
+#telon img{width:min(220px,50vw);height:auto}
+@media(prefers-reduced-motion:no-preference){
+.cinta-in{animation:marq 40s linear infinite}
+@keyframes marq{to{transform:translateX(-50%)}}
+#telon{visibility:visible;animation:telon .9s .8s ease forwards}
+#telon img{animation:logoin 1s ease both}
+@keyframes telon{to{opacity:0;visibility:hidden}}
+@keyframes logoin{from{opacity:0;transform:scale(.92)}50%{opacity:1;transform:none}}
+}
+</style>
 </head>
 <body>
+<div id="telon" aria-hidden="true"><img src="imagenes/Kiora.png" alt=""></div>
+
 <div class="topbar">Flores y detalles para cada momento especial ♡</div>
 <header>
   <a href="#inicio" class="logo" aria-label="Kiora Flores y Detalles"><img src="imagenes/Kiora.png" alt="Logo de Kiora Flores y Detalles"></a>
@@ -275,7 +321,8 @@ header{transition:box-shadow .3s}header.sc{box-shadow:0 6px 24px rgba(168,94,112
     <div class="dots" id="dots"></div>
   </section>
 
-  <section class="intro">
+  <div class="cinta" aria-hidden="true"><div class="cinta-in"><span>Flores frescas</span><i></i><span>Ramos y bouquets</span><i></i><span>Regalos personalizados</span><i></i><span>Entregas en Villahermosa</span><i></i><span>Hechos con amor</span><i></i><span>Flores frescas</span><i></i><span>Ramos y bouquets</span><i></i><span>Regalos personalizados</span><i></i><span>Entregas en Villahermosa</span><i></i><span>Hechos con amor</span><i></i></div></div>
+<section class="intro">
     <h2>Un detalle puede decirlo todo ♡</h2>
     <p>Descubre nuestros ramos florales, bouquets y regalos personalizados. También creamos diseños especiales adaptados a tu gusto y presupuesto.</p>
   </section>
