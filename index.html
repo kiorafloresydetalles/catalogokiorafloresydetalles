@@ -210,6 +210,49 @@ nav a{padding:12px 0;border-top:1px solid var(--line);width:100%}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<style id="mejoras">
+.sec,.intro,.contact,footer{position:relative;overflow:hidden}
+.sec>*:not(.deco),.intro>*:not(.deco),.contact>*:not(.deco),footer>*:not(.deco){position:relative;z-index:1}
+.deco{position:absolute;pointer-events:none;opacity:.5;z-index:0}
+.rs{color:#d99da9}.li{color:#cbb6d6}.pe{color:#f3bfa5}.le{color:#9fb08e}
+.head h2::after,.intro h2::after,.contact h2::after{content:"";display:block;width:90px;height:14px;margin:12px auto 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 14'%3E%3Cpath d='M0 7h34M56 7h34' stroke='%23d99da9' stroke-width='1.5'/%3E%3Cg fill='%23d99da9'%3E%3Ccircle cx='45' cy='2.6' r='2.6'/%3E%3Ccircle cx='45' cy='11.4' r='2.6'/%3E%3Ccircle cx='40.6' cy='7' r='2.6'/%3E%3Ccircle cx='49.4' cy='7' r='2.6'/%3E%3C/g%3E%3Ccircle cx='45' cy='7' r='1.8' fill='%23f6d27a'/%3E%3C/svg%3E") center/contain no-repeat}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:100%;height:2px;background:var(--pink);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:hover::after{transform:scaleX(1)}
+header{transition:box-shadow .3s}header.sc{box-shadow:0 6px 24px rgba(168,94,112,.12)}
+.logo img{transition:height .3s}header.sc .logo img{height:52px}
+.btn{transition:background .25s,transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(168,94,112,.25)}
+.btn:active{transform:scale(.97)}
+.cart-btn b{display:inline-block}
+#prog{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#d99da9,#a85e70);transform:scaleX(0);transform-origin:left;z-index:90}
+.petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.petal{position:absolute;top:-30px;border-radius:150% 0 150% 0;opacity:0}
+@media(max-width:820px){header.sc .logo img{height:44px}}
+@media(prefers-reduced-motion:no-preference){
+.anim .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.anim .rv.in{opacity:1;transform:none}
+.deco{animation:sway 8s ease-in-out infinite}.deco:nth-of-type(even){animation-duration:11s;animation-direction:reverse}
+@keyframes sway{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(8deg) translateY(-10px)}}
+@keyframes rise2{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.slide.on .hero-in>*{animation:rise2 .8s both}
+.slide.on .hero-in>*:nth-child(2){animation-delay:.12s}.slide.on .hero-in>*:nth-child(3){animation-delay:.24s}.slide.on .hero-in>*:nth-child(4){animation-delay:.36s}.slide.on .hero-in>*:nth-child(5){animation-delay:.48s}
+@keyframes pop{from{opacity:0;transform:translateY(40px) scale(.92)}}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.slide.on .arches .a1{animation:pop 1s .2s both,bob 6s 1.3s ease-in-out infinite}
+.slide.on .arches .a2{animation:pop 1s .4s both,bob 7s 1.5s ease-in-out infinite reverse}
+.slide.on .chip{animation:pop .8s .9s both,bob 5s 1.8s ease-in-out infinite}
+.slide.on .photo{animation:pop 1s .3s both,bob 7s 1.4s ease-in-out infinite}
+@keyframes breathe{50%{transform:translateY(-52%) scale(1.06)}}
+.slide.light .blob{animation:breathe 9s ease-in-out infinite}
+.petal{animation:fall linear infinite}
+@keyframes fall{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}10%{opacity:.7}100%{transform:translate3d(var(--dx),720px,0) rotate(540deg);opacity:0}}
+.wa::after{content:"";position:absolute;inset:0;border-radius:50px;animation:ring 2.6s infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(31,168,85,.5)}70%,100%{box-shadow:0 0 0 16px rgba(31,168,85,0)}}
+.cart-btn b.bump{animation:bump .45s}
+@keyframes bump{40%{transform:scale(1.4)}}
+}
+</style>
 </head>
 <body>
 <div class="topbar">Flores y detalles para cada momento especial ♡</div>
@@ -557,6 +600,27 @@ function zona(){const z=D[$("#zSel").value];
   $("#zWa").href=wa("Hola, Kiora. Quiero una entrega en: "+z.n+". ¿Me confirmas el costo de envío?")}
 $("#zSel").addEventListener("change",zona);zona();
 filtros();catalogo();pedido();
+</script>
+<script>
+(()=>{
+const R=!matchMedia("(prefers-reduced-motion:reduce)").matches,q=s=>document.querySelector(s);
+if(R)document.documentElement.classList.add("anim");
+document.body.insertAdjacentHTML("afterbegin",'<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="flor" viewBox="0 0 100 100"><g fill="currentColor"><ellipse cx="50" cy="26" rx="14" ry="22"/><ellipse cx="50" cy="26" rx="14" ry="22" transform="rotate(72 50 50)"/><ellipse cx="50" cy="26" rx="14" ry="22" transform="rotate(144 50 50)"/><ellipse cx="50" cy="26" rx="14" ry="22" transform="rotate(216 50 50)"/><ellipse cx="50" cy="26" rx="14" ry="22" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#f6d27a"/></symbol><symbol id="hoja" viewBox="0 0 60 100"><path d="M30 98C6 70 4 34 30 2c26 32 24 68 0 96z" fill="currentColor"/><path d="M30 92V16" stroke="#fff" stroke-opacity=".55" stroke-width="2" fill="none"/></symbol></defs></svg><div id="prog"></div>');
+const SECS=[[".intro",[["flor","rs","left:6%;top:18px",64],["flor","pe","right:8%;bottom:14px",52]]],["#catalogo",[["hoja","le","left:1.5%;top:30px",36],["flor","rs","right:2%;top:60px",70]]],["#como",[["flor","li","left:3%;bottom:30px",76],["hoja","le","right:4%;top:24px",40]]],["#personalizado",[["flor","pe","left:3%;top:40px",80],["flor","li","right:3%;bottom:36px",66]]],["#envios",[["hoja","le","right:3%;top:30px",42],["flor","rs","left:2%;bottom:24px",58]]],["#preguntas",[["flor","li","right:4%;top:24px",60],["hoja","le","left:3%;bottom:20px",36]]],["#contacto",[["flor","rs","left:6%;top:20px",70],["flor","li","right:8%;bottom:14px",60]]],["footer",[["flor","rs","left:6%;top:16px",46],["flor","pe","right:7%;bottom:12px",40]]]];
+SECS.forEach(([sel,ds])=>{const e=q(sel);if(!e)return;e.insertAdjacentHTML("afterbegin",ds.map(([t,c,p,w])=>`<svg class="deco ${c}" style="${p}" width="${w}" height="${t==="hoja"?Math.round(w*5/3):w}" aria-hidden="true"><use href="#${t}"/></svg>`).join(""))});
+const hero=q("#inicio");
+if(hero&&R){const p=document.createElement("div");p.className="petals";p.setAttribute("aria-hidden","true");const cs=["#f3bfc8","#e9a3b3","#fbd5c4","#d8c3e6"];
+for(let i=0;i<8;i++){const s=document.createElement("span"),z=10+(i*7%9);s.className="petal";s.style.cssText=`left:${(i*13+7)%96}%;width:${z}px;height:${z+4}px;background:${cs[i%4]};animation-duration:${9+i*1.7}s;animation-delay:${-i*2.3}s;--dx:${(i%2?1:-1)*(40+i*12)}px`;p.appendChild(s)}
+hero.appendChild(p)}
+if(R&&"IntersectionObserver"in window){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add("in");io.unobserve(t);setTimeout(()=>{t.classList.remove("rv","in");t.style.transitionDelay=""},1200)}}),{threshold:.12});
+const SEL=".head,.product,.steps li,.form-wrap,details,.envios>*,.contact>*:not(.deco),.intro>*:not(.deco)";
+const scan=()=>document.querySelectorAll(SEL).forEach(el=>{if(el.dataset.rv)return;el.dataset.rv=1;el.classList.add("rv");el.style.transitionDelay=Math.min([...el.parentNode.children].indexOf(el)%6,5)*70+"ms";io.observe(el)});
+let tm;new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(scan,50)}).observe(document.body,{childList:true,subtree:true});scan()}
+const hd=q("header"),pg=q("#prog");
+addEventListener("scroll",()=>{const h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle("sc",scrollY>40);pg.style.transform="scaleX("+(h>0?scrollY/h:0)+")"},{passive:true});
+const c=q("#cnt");if(c&&R)new MutationObserver(()=>{c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump")}).observe(c,{childList:true,characterData:true,subtree:true});
+})();
 </script>
 </body>
 </html>
