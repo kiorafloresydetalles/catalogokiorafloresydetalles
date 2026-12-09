@@ -364,15 +364,73 @@ summary::after{color:var(--gold-t)}
 .temp-banner .count{font:italic 500 24px var(--serif);color:#f1dfb5;margin-top:24px}
 .temp-banner .deco{opacity:.3;color:#fff}
 .petal.g{background:none!important;width:auto!important;height:auto!important;border-radius:0;font-size:var(--fs);line-height:1}
-html[data-temp=navidad]{--rose:#a63a48;--rose-d:#7f2a37;--pink:#e3a1a8;--blush:#fbeaea;--line:#f0d9d9;--leaf:#3f6b4f;--tb1:#1f4a38;--tb2:#133124}
 html[data-temp=sanvalentin]{--rose:#b8324f;--rose-d:#8c2139;--pink:#f0a3b4;--blush:#fde8ee;--line:#f6d5de;--tb1:#8c2139;--tb2:#5e1426}
 html[data-temp=madres]{--rose:#b0587a;--rose-d:#85405c;--pink:#e7a9c2;--blush:#fbe9f1;--line:#f1d6e2;--tb1:#85405c;--tb2:#5a2a3f}
-html[data-temp=navidad] .topbar,html[data-temp=navidad] .cinta{background:#1f4a38}
-html[data-temp=navidad] .slide.light h1{color:#4a1f26}
-html[data-temp=navidad] .rs{color:#c9606c}html[data-temp=navidad] .li{color:#6f9a7e}html[data-temp=navidad] .pe{color:#d9b46a}html[data-temp=navidad] .le{color:#3f6b4f}
+html[data-temp^=amarillas]{--tb1:#8a6417;--tb2:#5a420f}
+html[data-temp=moradas]{--tb1:#5b3a7a;--tb2:#3b2552}
+html[data-temp^=amarillas] .topbar,html[data-temp^=amarillas] .cinta{background:#8a6417}
+html[data-temp=moradas] .topbar,html[data-temp=moradas] .cinta{background:#5b3a7a}
 html[data-temp=sanvalentin] .cinta{background:#8c2139}html[data-temp=sanvalentin] .slide.light h1{color:#5e1426}
 html[data-temp=madres] .cinta{background:#85405c}html[data-temp=madres] .slide.light h1{color:#5a2a3f}
 @media(prefers-reduced-motion:no-preference){.luces i{animation:tw 2.4s ease-in-out infinite}@keyframes tw{50%{opacity:.3}}}
+</style>
+<style id="belleza">
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23b8935a' stroke-opacity='.11' stroke-width='1'%3E%3Cg transform='translate(60 60)'%3E%3Cellipse cy='-10' rx='4.5' ry='8'/%3E%3Cellipse cy='-10' rx='4.5' ry='8' transform='rotate(72)'/%3E%3Cellipse cy='-10' rx='4.5' ry='8' transform='rotate(144)'/%3E%3Cellipse cy='-10' rx='4.5' ry='8' transform='rotate(216)'/%3E%3Cellipse cy='-10' rx='4.5' ry='8' transform='rotate(288)'/%3E%3Ccircle r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.sec:not(.ref-s){background-image:radial-gradient(55% 45% at 12% 0%,rgba(248,233,235,.85),transparent 70%),radial-gradient(50% 40% at 92% 100%,rgba(243,237,246,.75),transparent 70%)}
+.intro p{font:italic 500 clamp(20px,2.4vw,27px)/1.5 var(--serif);color:var(--rose-d);max-width:760px}
+.steps{position:relative}
+.steps li{position:relative}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:-19px;top:44px;width:19px;height:1px;background:var(--gold)}
+.pimg::before{content:"Ver foto";position:absolute;left:50%;bottom:16px;z-index:2;transform:translate(-50%,10px);opacity:0;background:rgba(255,250,247,.96);color:var(--rose-d);font:500 11px 'Cinzel',serif;letter-spacing:.16em;text-transform:uppercase;padding:8px 18px;transition:opacity .35s,transform .35s;pointer-events:none}
+.product:hover .pimg::before{opacity:1;transform:translate(-50%,0)}
+.product{transition:transform .25s ease-out,box-shadow .3s;transform-style:preserve-3d}
+.product:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px)}
+.contact{padding-block:104px}
+.contact::before,.temp-banner::before{content:"";position:absolute;inset:22px;border:1px solid rgba(184,147,90,.55);pointer-events:none}
+.contact h2{font-size:clamp(36px,5vw,56px)}
+.social a{display:inline-flex;align-items:center}
+.social a svg{width:16px;height:16px;margin-right:8px;flex-shrink:0}
+.dr{box-shadow:-24px 0 60px -30px rgba(0,0,0,.5)}
+.dr header{border-bottom:1px solid rgba(184,147,90,.5)}
+.dr h2{letter-spacing:.04em}
+.items li.note::before{content:"✿";display:block;font-size:36px;color:var(--pink);margin-bottom:6px}
+.lb{backdrop-filter:blur(6px);background:rgba(30,20,23,.88)}
+.toast{background:#4a2c36;border:1px solid var(--gold);font:italic 500 18px var(--serif);padding:10px 26px}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--cream)}::-webkit-scrollbar-thumb{background:var(--pink);border:2px solid var(--cream);border-radius:10px}
+@media(max-width:820px){.steps li:not(:last-child)::after{display:none}.contact{padding-block:80px}}
+</style>
+<style id="elegancia">
+.scr{color:var(--gold-t);background:linear-gradient(100deg,#8a6a38 0%,#d9bd7d 45%,#97722f 70%,#c9a45c 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.cita .scr,.temp-banner .scr{background:none;-webkit-text-fill-color:currentColor}
+.pilares{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:34px;max-width:1080px;margin:auto}
+.pilar{text-align:center;padding:10px 12px}
+.pilar .ic{width:44px;height:44px;color:var(--gold);margin-bottom:12px}
+.pilar h3{font:500 25px/1.15 var(--serif);color:var(--rose-d);margin-bottom:8px}
+.pilar p{font-size:15px;color:var(--muted)}
+.cita{background:linear-gradient(135deg,#5e3040,#3c1f29);padding:96px 6%;text-align:center;border-block:1px solid var(--gold)}
+.cita .scr{display:block;color:#e8cf9d;font-size:clamp(42px,7vw,84px);line-height:1.15}
+.cita i{display:block;width:70px;height:1px;background:var(--gold);margin:22px auto 16px}
+.cita small{font:500 12px 'Cinzel',serif;letter-spacing:.3em;text-transform:uppercase;color:#f1dfb5}
+.igrid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;max-width:1180px;margin:auto}
+.igrid a{position:relative;display:block;aspect-ratio:1;overflow:hidden;background:var(--blush)}
+.igrid img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.igrid a:hover img{transform:scale(1.08)}
+.igrid a::after{content:"";position:absolute;inset:0;background:rgba(94,48,64,.35);opacity:0;transition:opacity .35s}
+.igrid a:hover::after{opacity:1}
+.igcta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.scallop{height:15px;background:radial-gradient(circle at 15px 0,#4a2c36 14px,transparent 15px) 0 0/30px 15px repeat-x}
+footer{border-top:0;text-align:left;padding:64px 6% 28px}
+.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1.4fr;gap:44px;max-width:1080px;margin:auto}
+.fbrand strong{display:block}
+.fsub{display:block;letter-spacing:.12em;opacity:.85;margin:4px 0 14px}
+footer h4{font:500 12px 'Cinzel',serif;letter-spacing:.24em;text-transform:uppercase;color:#e8cf9d;margin-bottom:14px}
+footer .fgrid a{display:block;opacity:.9;margin-bottom:6px}
+footer .fgrid a:hover{color:#e8cf9d}
+footer .social{justify-content:flex-start;margin-top:14px}
+footer .social a{display:inline-flex;margin:0}
+.copy{max-width:1080px;margin:40px auto 0!important;padding-top:20px;border-top:1px solid rgba(232,207,157,.3);text-align:center;font-size:13px;opacity:.8}
+@media(max-width:820px){.igrid{grid-template-columns:repeat(3,1fr)}.fgrid{grid-template-columns:1fr;text-align:center}footer .social{justify-content:center}.cita{padding:72px 6%}}
+@media(prefers-reduced-motion:no-preference){.scr{animation:foil 7s ease-in-out infinite alternate}.cita .scr,.temp-banner .scr{animation:none}@keyframes foil{to{background-position:100% 0}}}
 </style>
 </head>
 <body>
@@ -404,7 +462,17 @@ html[data-temp=madres] .cinta{background:#85405c}html[data-temp=madres] .slide.l
     <p>Descubre nuestros ramos florales, bouquets y regalos personalizados. También creamos diseños especiales adaptados a tu gusto y presupuesto.</p>
   </section>
 
-  <section class="sec" id="catalogo">
+  <section class="sec" id="esencia">
+  <div class="head"><h2>Así es Kiora</h2><p>Detalles florales hechos con cariño, para cada momento especial.</p></div>
+  <div class="pilares">
+    <div class="pilar"><svg class="ic" aria-hidden="true" style="fill:currentColor;stroke:none"><use href="#flor"/></svg><h3>Flores frescas</h3><p>Elegimos cada flor con cuidado para que tu detalle llegue bonito.</p></div>
+    <div class="pilar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><h3>Pedidos con agenda</h3><p>Trabajamos bajo agenda para cuidar la frescura de las flores.</p></div>
+    <div class="pilar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10"/><rect x="3" y="7" width="18" height="3"/><path d="M12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0"/></svg><h3>Regalos personalizados</h3><p>Ramos y regalos adaptados a tu gusto y a tu presupuesto.</p></div>
+    <div class="pilar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><h3>Entregas en Villahermosa</h3><p>Llevamos tu detalle hasta la persona especial, desde $40.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="catalogo">
     <div class="head">
       <h2>Nuestro catálogo</h2>
       <p>Agrega lo que te guste a tu pedido y envíalo completo por WhatsApp. Los precios son de referencia; confirmamos disponibilidad contigo.</p>
@@ -436,7 +504,15 @@ html[data-temp=madres] .cinta{background:#85405c}html[data-temp=madres] .slide.l
   <p class="refcta">¿Ya recibiste tu ramo? <a href="https://wa.me/529601011637?text=Hola%2C%20Kiora.%20Quiero%20compartir%20la%20foto%20de%20mi%20ramo%20%F0%9F%8C%B7" target="_blank" rel="noopener">Compártenos tu foto</a></p>
 </section>
 
-  <section class="sec" id="personalizado">
+  <section class="cita"><span class="scr">Cada detalle cuenta una historia</span><i></i><small>Kiora · Flores y detalles</small></section>
+
+<section class="sec igs" id="instagram">
+  <div class="head"><h2>Síguenos en Instagram</h2><p>@floreskiora · Mira más ramos y detalles recientes.</p></div>
+  <div class="igrid" id="igrid"></div>
+  <p class="igcta"><a class="btn" href="https://www.instagram.com/floreskiora" target="_blank" rel="noopener">Ver Instagram</a><a class="btn line" href="https://www.facebook.com/FloresKiora1226" target="_blank" rel="noopener">Ver Facebook</a></p>
+</section>
+
+<section class="sec" id="personalizado">
     <div class="head"><h2>Personaliza tu regalo</h2><p>Realizamos ramos y regalos personalizados adaptados a tu presupuesto. Cuéntanos tu idea.</p></div>
     <form class="form-wrap" id="orderForm">
       <label for="nombre">Tu nombre</label>
@@ -455,14 +531,14 @@ html[data-temp=madres] .cinta{background:#85405c}html[data-temp=madres] .slide.l
   </section>
 
   <section class="sec" id="envios">
-    <div class="head"><h2>Entregas en Villahermosa</h2><p>Entregamos en toda la ciudad. El envío empieza en $50 y depende de la distancia desde nuestro taller.</p></div>
+    <div class="head"><h2>Entregas en Villahermosa</h2><p>Entregamos en toda la ciudad. El envío empieza en $40 y depende de la distancia desde nuestro taller.</p></div>
     <div class="envios">
       <div class="calc">
         <h3>Calcula tu envío</h3>
         <label for="zSel">¿A qué zona lo enviamos?</label><select id="zSel"></select>
         <p class="res" id="zRes" aria-live="polite"></p>
         <ul class="zlist" id="zList"></ul>
-        <p style="font-size:13px;color:var(--muted);margin-bottom:12px">El costo final se confirma según la ubicación exacta. Entrega urgente: +$20. En fechas de alta demanda (14 de febrero, 10 de mayo) las tarifas pueden ajustarse.</p>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:12px">El costo final se confirma según la ubicación exacta. Las ubicaciones fuera de estas zonas se cotizan por separado, y las entregas urgentes están sujetas a disponibilidad. El costo de envío se suma al precio del arreglo.</p>
         <a class="btn" id="zWa" href="#" target="_blank" rel="noopener">Confirmar mi colonia por WhatsApp</a>
       </div>
       <div class="mapbox">
@@ -479,7 +555,7 @@ html[data-temp=madres] .cinta{background:#85405c}html[data-temp=madres] .slide.l
       <details><summary>¿Con cuánta anticipación debo pedir?</summary><p>Trabajamos bajo agenda para cuidar la frescura de las flores. Te sugerimos pedir con 1 o 2 días de anticipación, o más tiempo en fechas especiales.</p></details>
       <details><summary>¿Cómo se paga?</summary><p>Solicitamos el 50% de anticipo para apartar tu pedido y el resto se liquida antes de la entrega. Aceptamos transferencias y efectivo.</p></details>
       <details><summary>¿Los precios del catálogo son finales?</summary><p>Son precios de referencia. Antes de pagar confirmamos contigo disponibilidad, detalles y el precio final.</p></details>
-      <details><summary>¿Hacen entregas y cuánto cuestan?</summary><p>Entregamos en toda Villahermosa. El costo depende de la zona, desde $50, y una entrega urgente cuesta $20 más. También entregamos en puntos acordados como Plaza de Armas o City Center. Por ahora solo entregamos dentro de Villahermosa. Elige tu colonia en la sección de envíos para ver el costo.</p></details>
+      <details><summary>¿Hacen entregas y cuánto cuestan?</summary><p>Entregamos en toda Villahermosa. El costo depende de la zona, desde $40, y las entregas urgentes están sujetas a disponibilidad. También entregamos en puntos acordados como Plaza de Armas o City Center. Por ahora solo entregamos dentro de Villahermosa. Elige tu colonia en la sección de envíos para ver el costo.</p></details>
       <details><summary>¿Puedo pasar a recoger mi pedido?</summary><p>Sí, en calle Cuitláhuac No. 110, Nueva Villahermosa. Avísanos antes por WhatsApp para tenerlo listo.</p></details>
       <details><summary>¿Puedo pedir un diseño que no está en el catálogo?</summary><p>Sí. Envíanos una foto de referencia o llena el formulario de personalizados con tu idea y presupuesto, y te cotizamos.</p></details>
     </div>
@@ -493,11 +569,14 @@ html[data-temp=madres] .cinta{background:#85405c}html[data-temp=madres] .slide.l
   </section>
 </main>
 
+<div class="scallop" aria-hidden="true"></div>
 <footer>
-  <strong>KIORA</strong><p>Flores y detalles</p>
-  <p>Cada detalle cuenta una historia.</p>
-  <div class="social"><a href="https://www.facebook.com/FloresKiora1226" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/floreskiora" target="_blank" rel="noopener">Instagram</a></div>
-  <p>© 2026 Kiora. Todos los derechos reservados.</p>
+  <div class="fgrid">
+    <div class="fbrand"><strong>KIORA</strong><span class="fsub">Flores y detalles</span><p>Cada detalle cuenta una historia.</p></div>
+    <div><h4>Explora</h4><a href="#catalogo">Catálogo</a><a href="#referencias">Referencias</a><a href="#personalizado">Personalizados</a><a href="#envios">Envíos</a><a href="#preguntas">Preguntas</a></div>
+    <div><h4>Contacto</h4><p>Calle Cuitláhuac No. 110<br>Nueva Villahermosa, Villahermosa, Tabasco</p><a href="https://wa.me/529601011637" target="_blank" rel="noopener">WhatsApp · 960 101 1637</a><div class="social"><a href="https://www.facebook.com/FloresKiora1226" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/floreskiora" target="_blank" rel="noopener">Instagram</a></div></div>
+  </div>
+  <p class="copy">© 2026 Kiora. Todos los derechos reservados.</p>
 </footer>
 
 <a href="#" class="wa" id="waFloat" target="_blank" rel="noopener">♡ WhatsApp</a>
@@ -510,7 +589,7 @@ html[data-temp=madres] .cinta{background:#85405c}html[data-temp=madres] .slide.l
     <div class="g2"><div><label for="cNombre">Tu nombre</label><input id="cNombre" autocomplete="name"></div><div><label for="cFecha">Para el día</label><input id="cFecha" type="date"></div></div>
     <label for="cEntrega">¿Entrega o recoges?</label>
     <select id="cEntrega"><option value="Entrega a domicilio">Entrega a domicilio o punto acordado</option><option>Paso a recoger</option></select>
-    <div id="zonaWrap"><label for="cZona">Tu zona</label><select id="cZona"></select><label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="cUrg" style="width:auto"> Entrega urgente (+$20)</label></div>
+    <div id="zonaWrap"><label for="cZona">Tu zona</label><select id="cZona"></select><label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="cUrg" style="width:auto"> Entrega urgente (sujeta a disponibilidad)</label></div>
     <div class="tot" style="margin-top:16px"><span>Total de referencia</span><span id="total">$0</span></div>
     <p class="note" id="totNote"></p>
     <a class="btn" id="sendCart" href="#" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
@@ -534,35 +613,32 @@ const P=(nombre,categoria,descripcion,precio,imagen)=>({nombre,categoria,descrip
 const N=(...a)=>({...P(...a),nuevo:true});
 // Precios y fotos: edítalos aquí. precio:null muestra "Consultar precio".
 const productos=[
-P("Atardecer Rosado",R,"6 rosas rosadas + 3 gerberas naranjas con centro amarillo, abundante statice morado y nube.",430,"atardecer-rosado.jpg"),
-P("Ramo Luz de Noche",R,"2 girasoles + gypsophila + solidago.",350,"ramo-luz-de-noche.png"),
-P("Ramo Un Sol Para Ti",R,"1 girasol + nubes + envoltura del color de tu preferencia.",250,"un-sol-para-ti.png"),
+P("Atardecer Rosado",R,"6 rosas rosadas + 3 gerberas naranjas con centro amarillo, abundante statice morado y nube.",450,"atardecer-rosado.jpg"),
 P("Ramo Eres Mi Sol",R,"2 girasoles + claveles rosados + nubes + follaje verde.",400,"eres-mi-sol.jpg"),
-P("Ramo Cinco Razones Para Amarte",R,"5 rosas rojas + nubes.",150,"cinco-razones-para-amarte.png"),
-P("Ramo Te Quiero Soleado",R,"6 girasoles + 6 rosas + solidago.",600,"te-quiero-soleado.png"),
+P("Ramo Cinco Razones Para Amarte",R,"5 rosas rojas + nubes.",250,"cinco-razones-para-amarte.png"),
+P("Ramo Te Quiero Soleado",R,"6 girasoles + 6 rosas + solidago.",800,"te-quiero-soleado.png"),
 P("Ramo Dulce Amanecer",R,"6 rosas rosadas + crisantemos + follaje verde (solidago).",350,"dulce-amanecer.jpg"),
 P("Ramo Dulce Ternura",R,"1 girasol grande + 4 rosas fucsias + astromelias + follaje verde (solidago).",480,"dulce-ternura.jpg"),
-P("Ramo Tres Suspiros",R,"3 rosas blancas + nubes.",100,"tres-suspiros.png"),
-P("Ramo Coqueta",R,"1 gerbera + gypsophila + solidago.",150,"coqueta.png"),
 P("Ramo Princesa",R,"5 rosas rosadas + gypsophila.",350,"princesa.JPG"),
-P("Bouquet Pasión Eterna",B,"20 rosas rojas naturales premium + nube natural (gypsophila) + envoltura con bordes blancos + moño de listón + tarjeta personalizada.",450,"bouquet-pasion-eterna.PNG"),
-P("Bouquet Pureza",B,"7 rosas blancas naturales + nube natural (gypsophila) + follaje verde + envoltura color crema + listón de satén + tarjeta personalizada.",260,"bouquet-pureza.png"),
+P("Bouquet Pasión Eterna",B,"20 rosas rojas naturales premium + nube natural (gypsophila) + envoltura con bordes blancos + moño de listón + tarjeta personalizada.",550,"bouquet-pasion-eterna.PNG"),
 P("Bouquet Dulce Mix",B,"Mix de chocolates (Kinder Bueno, Twix, Kit Kat, Snickers, etc.) + envoltura premium + listón decorativo + tarjeta personalizada con texto a tu elección.",800,"bouquet-dulce-mix.png"),
 P("Bouquet de Globos Personalizado con Helio",G,"2 globos estrella + globo burbuja con globo dorado por dentro y letras personalizadas + globo plateado + globo dorado + 8 globos rojos.",1600,"bouquet-globos-helio.png"),
-P("Bouquet Dulce Sorpresa",B,"Bouquet de dulces. Personaliza tu detalle y consulta disponibilidad.",500,"bouquet-dulce-sorpresa.PNG"),
-P("Bouquet Esencia",B,"Un detalle floral especial. Consulta opciones y disponibilidad.",450,"bouquet-esencia.PNG"),
+P("Bouquet Dulce Sorpresa",B,"Bouquet de dulces. Personaliza tu detalle y consulta disponibilidad.",700,"bouquet-dulce-sorpresa.PNG"),
+P("Bouquet Esencia",B,"Un detalle floral especial. Consulta opciones y disponibilidad.",600,"bouquet-esencia.PNG"),
 P("Globo Personalizable",G,"Globo personalizado con el mensaje de tu elección. Consulta medidas y disponibilidad.",250,"Globo-personalizable.PNG"),
-P("Ramo de 30 Gerberas",R,"Arreglo de 30 gerberas. Consulta colores y disponibilidad.",850,"treinta-gerberas.jpg"),
+P("Ramo de 30 Gerberas",R,"Arreglo de 30 gerberas. Consulta colores y disponibilidad.",1000,"treinta-gerberas.jpg"),
 // Bouquet Encanto Rosado: tres presentaciones independientes para elegir tamaño y precio.
 P("Bouquet Encanto Rosado | Grande",B,"Un hermoso ramo de rosas rosadas y astromelias, acompañado de una delicada envoltura en tonos pastel. Presentación grande. El detalle perfecto para sorprender, expresar cariño y hacer especial cualquier ocasión. Puedes agregar una tarjeta con tu mensaje personalizado. Entregas en Villahermosa, Tabasco.",700,"bouquet-encanto-rosado-detalle.jpg"),
 P("Bouquet Encanto Rosado | Mediano",B,"Un hermoso ramo de rosas rosadas y astromelias, acompañado de una delicada envoltura en tonos pastel. Presentación mediana. El detalle perfecto para sorprender, expresar cariño y hacer especial cualquier ocasión. Puedes agregar una tarjeta con tu mensaje personalizado. Entregas en Villahermosa, Tabasco.",450,"bouquet-encanto-rosado-mediano.jpg"),
 P("Bouquet Encanto Rosado | Pequeño",B,"Un hermoso ramo de rosas rosadas y astromelias, acompañado de una delicada envoltura en tonos pastel. Presentación pequeña. El detalle perfecto para sorprender, expresar cariño y hacer especial cualquier ocasión. Puedes agregar una tarjeta con tu mensaje personalizado. Entregas en Villahermosa, Tabasco.",250,"bouquet-encanto-rosado-pequeno.jpg"),
-N("Ramo Fucsia Encanto",R,"Gerberas fucsia con flor morada fina, en papel durazno con listón rojo.",500,"ramo-fucsia-encanto.jpg"),
-N("Ramo Lavanda",R,"5 rosas lila con gypsophila, en papel vino.",230,"ramo-lavanda.jpg"),
+N("Ramo Fucsia Encanto",R,"Gerberas fucsia con flor morada fina, en papel durazno con listón rojo.",550,"ramo-fucsia-encanto.jpg"),
+N("Ramo Lavanda",R,"Rosas lila con gypsophila, en cono de papel rosado.",250,"ramo-lavanda-2.jpg"),
 N("Ramo Mariposa",R,"Lirios blancos con flores fucsia y mariposas doradas, en papel rosado con moño de satén.",700,"ramo-mariposa.jpg"),
-N("Ramo Fuego",R,"Gerberas rojas y naranjas con gypsophila, en papel negro con borde dorado.",360,"ramo-fuego.jpg"),
-N("Ramo Arcoíris",R,"Gerberas de varios colores con flor fina, en papel crema con borde dorado.",500,"ramo-arcoiris.jpg"),
+N("Ramo Fuego",R,"Gerberas rojas y naranjas con gypsophila, en papel negro con borde dorado.",400,"ramo-fuego.jpg"),
+N("Ramo Arcoíris",R,"Gerberas de varios colores con flor fina, en papel crema con borde dorado.",600,"ramo-arcoiris.jpg"),
 N("Ramo Primavera Lila",R,"Rosas lavanda con espigas verdes y gypsophila, en papel rosado y blanco con listón morado.",500,"ramo-primavera-lila.jpg"),
+N("Ramo Escarlata",R,"Rosas rojas con gypsophila, en papel negro con borde dorado y tarjeta.",400,"ramo-escarlata.jpg"),
+N("Ramo Rubí",R,"Rosas rojas con alstroemerias rosadas y follaje verde, en papel blanco con borde dorado y listón rojo.",450,"ramo-rubi.jpg"),
 ];
 const RX=[["Rosas",/\brosas?\b/i,0],["Girasoles",/girasol/i,0],["Gerberas",/gerbera/i,0],["Crisantemos",/crisantemo/i,0],["Lirios",/lirio|azucena/i,0],["Dulces",/chocolate|ferrero|kinder|dulces/i,0],["Globos y regalos",/globo|huacal/i,1]];
 productos.forEach(p=>{p.tipos=RX.filter(([,r,n])=>r.test(n?p.nombre+" "+p.descripcion:p.descripcion)).map(x=>x[0]);if(p.categoria===B)p.tipos.push("Bouquets")});
@@ -686,7 +762,7 @@ const chip=(n,c)=>byName(n)?`<span class="chip ${c}"><b>${n}</b>${mxn(byName(n).
 $("#slides").innerHTML=portada.map((x,i)=>{
   if(x.light)return `<div class="slide light on" aria-hidden="false"><span class="blob"></span><div class="hero-in"><h1>${x.t}</h1><p>${x.p}</p>
   <div class="btns"><a href="#catalogo" class="btn">Ver el catálogo</a><a href="#personalizado" class="btn line">Crear uno a mi gusto</a></div>
-  <ul class="facts"><li><b>Entrega en Villahermosa</b>desde $50</li><li><b>Aparta con 50%</b>el resto al entregar</li><li><b>Diseños a tu gusto</b>según tu presupuesto</li></ul></div>
+  <ul class="facts"><li><b>Entrega en Villahermosa</b>desde $40</li><li><b>Aparta con 50%</b>el resto al entregar</li><li><b>Diseños a tu gusto</b>según tu presupuesto</li></ul></div>
   <div class="arches" aria-hidden="true">${arco("Ramo Coqueta","a1")}${arco("Ramo Princesa","a2")}${chip("Ramo Coqueta","c1")}${chip("Ramo Princesa","c2")}</div></div>`;
   const pr=x.n?byName(x.n):null,img=pr?pr.imagen:x.img;
   const tit=i?`<h2>${x.t}</h2>`:`<h1>${x.t}</h1>`;
@@ -716,17 +792,18 @@ let tx=0;hero.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passiv
 hero.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)ir(hi+(d<0?1:-1))});
 $("#inicio").classList.toggle("lt",!!portada[0].light);auto(true);
 // Tarifario de envío (MXN). Edita precios y colonias aquí. d:true muestra "desde".
-const ENVIO_BASE=50,URGENTE=20;
+const ENVIO_BASE=40,URGENTE=0;
 const zonas=[
-{z:"Zona 1 · Local",c:50,l:["Nueva Villahermosa","Loma Linda","Linda Vista","El Águila","Florida","Jesús García","López Mateos"]},
+{z:"Zona 1 · Local",c:40,l:["Nueva Villahermosa","Loma Linda","Linda Vista","El Águila","Florida","Jesús García","López Mateos"]},
 {z:"Zona 2 · Centro",c:50,l:["Centro Histórico","Zona Luz","Plaza de Armas","Parque Juárez","Reforma","Mayito","Guayabal","Atasta"]},
-{z:"Zona 3 · Tamulté",c:60,l:["Tamulté de las Barrancas"]},
-{z:"Zona 4 · Intermedia",c:65,l:["Primero de Mayo","FOVISSSTE","18 de Marzo","Punta Brava"]},
-{z:"Zona 5 · Comercial",c:75,l:["Tabasco 2000","Galerías","City Center","La Choca","Carrizal"]},
-{z:"Zona 6 · Oriente",c:85,l:["Gaviotas Norte","Gaviotas Sur","La Manga","Casa Blanca","Tierra Colorada"]},
-{z:"Zona 7 · Periférica",c:110,d:true,l:["Indeco","Lagunas","Ciudad Industrial","Miguel Hidalgo","Sabina"]}
+{z:"Zona 3 · Tamulté",c:65,l:["Tamulté de las Barrancas"]},
+{z:"Zona 4 · Intermedia",c:60,l:["Primero de Mayo","FOVISSSTE","18 de Marzo","Punta Brava"]},
+{z:"Zona 5 · Comercial",c:65,l:["Tabasco 2000","Galerías"]},
+{z:"Zona 6 · Oriente",c:65,l:["Gaviotas Norte","Gaviotas Sur","La Manga","Casa Blanca","Tierra Colorada"]},
+{z:"Zona 7 · Periférica",c:60,l:["Indeco","Lagunas","Ciudad Industrial"]},
+{z:"Zona 8 · Extendida",c:100,l:["Miguel Hidalgo","Sabina"]}
 ];
-const puntos=[["Plaza de Armas",50],["Parque Juárez",50],["Parque Tomás Garrido",50],["Parque La Pólvora",60],["Plaza Crystal",65],["Parque La Choca",75],["City Center",75],["Plaza Las Américas",75]];
+const puntos=[["Plaza de Armas",50],["Parque Juárez",50],["Parque Tomás Garrido",50],["Parque La Pólvora",50],["Las Américas",60],["La Choca",65],["Plaza Crystal",65],["City Center",70]];
 const D=[];
 zonas.forEach(g=>g.l.forEach(n=>D.push({n,c:g.c,g:g.z,d:g.d})));
 puntos.forEach(([n,c])=>D.push({n:"Punto: "+n,c,g:"Puntos de entrega"}));
@@ -754,7 +831,7 @@ for(let i=0;i<8;i++){const s=document.createElement("span"),z=10+(i*7%9);s.class
 hero.appendChild(p)}
 if(R&&"IntersectionObserver"in window){
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add("in");io.unobserve(t);setTimeout(()=>{t.classList.remove("rv","in");t.style.transitionDelay=""},1200)}}),{threshold:.12});
-const SEL=".head,.product,.refs figure,.steps li,.form-wrap,details,.envios>*,.contact>*:not(.deco),.intro>*:not(.deco)";
+const SEL=".head,.product,.pilar,.refs figure,.steps li,.form-wrap,details,.envios>*,.contact>*:not(.deco),.intro>*:not(.deco)";
 const scan=()=>document.querySelectorAll(SEL).forEach(el=>{if(el.dataset.rv)return;el.dataset.rv=1;el.classList.add("rv");el.style.transitionDelay=Math.min([...el.parentNode.children].indexOf(el)%6,5)*70+"ms";io.observe(el)});
 let tm;new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(scan,50)}).observe(document.body,{childList:true,subtree:true});scan()}
 const hd=q("header"),pg=q("#prog");
@@ -792,9 +869,11 @@ const q=s=>document.querySelector(s),R=!matchMedia("(prefers-reduced-motion:redu
 const dias=(mes,dia)=>Math.round((new Date(hoy.getFullYear(),mes-1,dia)-new Date(hoy.getFullYear(),m-1,d))/864e5);
 const cuenta=(mes,dia,nom,hoyT,pas)=>{const n=dias(mes,dia);return n>0?(n===1?"Falta 1 día para "+nom:"Faltan "+n+" días para "+nom):n===0?hoyT:pas};
 const T={
-navidad:{on:m===12||(m===1&&d<=6),glifos:["❄","❅","✦"],cols:["#9fc3b0","#e3a1a8","#d9b46a","#9fc3d6"],top:"Navidad en Kiora ♡ Pide tu detalle con anticipación",tag:"Especial de Navidad",script:"Especial de Navidad",h:"Esta Navidad regala flores",p:"Arreglos y detalles para sorprender a quien más quieres. Cuéntanos tu idea navideña y la diseñamos según tu presupuesto.",cta:"Pedir mi detalle navideño",simb:["copo","estrella"],hoja:"acebo",luces:1,cnt:()=>cuenta(12,25,"Navidad","¡Hoy es Navidad!","¡Feliz Navidad y próspero año nuevo!")},
 sanvalentin:{on:(m===1&&d>=20)||(m===2&&d<=14),glifos:["♥","♡"],cols:["#e8899f","#f0a3b4","#c9606c"],top:"San Valentín en Kiora ♡ Reserva tu detalle con tiempo",tag:"San Valentín",script:"Amor en cada detalle",h:"Dile “te quiero” con flores",p:"Ramos, bouquets y regalos para el 14 de febrero. Pide con anticipación para asegurar tu fecha.",cta:"Pedir mi detalle",simb:["corazon","corazon"],luces:0,cnt:()=>cuenta(2,14,"San Valentín","¡Hoy es San Valentín!","")},
-madres:{on:(m===4&&d>=25)||(m===5&&d<=10),glifos:["✿","❀"],cols:["#e7a9c2","#f3bfc8","#d9b46a"],top:"Día de las Madres en Kiora ♡ Sorprende a mamá",tag:"Día de las Madres",script:"Para mamá",h:"Flores para la mujer de tu vida",p:"Ramos y detalles para el 10 de mayo. Reserva con tiempo y cuéntanos cómo es mamá.",cta:"Pedir el detalle de mamá",simb:["flor","flor"],luces:0,cnt:()=>cuenta(5,10,"el Día de las Madres","¡Feliz Día de las Madres!","")}
+madres:{on:(m===4&&d>=25)||(m===5&&d<=10),glifos:["✿","❀"],cols:["#e7a9c2","#f3bfc8","#d9b46a"],top:"Día de las Madres en Kiora ♡ Sorprende a mamá",tag:"Día de las Madres",script:"Para mamá",h:"Flores para la mujer de tu vida",p:"Ramos y detalles para el 10 de mayo. Reserva con tiempo y cuéntanos cómo es mamá.",cta:"Pedir el detalle de mamá",simb:["flor","flor"],luces:0,cnt:()=>cuenta(5,10,"el Día de las Madres","¡Feliz Día de las Madres!","")},
+amarillasM:{on:m===3&&d>=10&&d<=21,glifos:["✿","❀","✦"],cols:["#e6c35c","#f2d36b","#d9a441"],top:"Flores amarillas en Kiora ♡ 21 de marzo",tag:"Flores amarillas",script:"21 de marzo",h:"Regala flores amarillas",p:"Girasoles y flores amarillas para dar la bienvenida a la primavera. Pide con anticipación para asegurar tu ramo.",cta:"Ver girasoles",f:"Girasoles",simb:["flor","flor"],luces:0,cnt:()=>cuenta(3,21,"el día de las flores amarillas","¡Hoy se regalan flores amarillas!","")},
+amarillasS:{on:m===9&&d>=10&&d<=21,glifos:["✿","❀","✦"],cols:["#e6c35c","#f2d36b","#d9a441"],top:"Flores amarillas en Kiora ♡ 21 de septiembre",tag:"Flores amarillas",script:"21 de septiembre",h:"Regala flores amarillas",p:"Girasoles y flores amarillas para sorprender a quien más quieres. Pide con anticipación para asegurar tu ramo.",cta:"Ver girasoles",f:"Girasoles",simb:["flor","flor"],luces:0,cnt:()=>cuenta(9,21,"el día de las flores amarillas","¡Hoy se regalan flores amarillas!","")},
+moradas:{on:m===11&&d>=2&&d<=9,glifos:["✿","❀"],cols:["#b99ad0","#d8c3e6","#9b7bb8"],top:"Flores moradas en Kiora ♡ 9 de noviembre",tag:"Flores moradas",script:"9 de noviembre",h:"Regala flores moradas",p:"Rosas lila y tonos morados para sorprender. Pide con anticipación para asegurar tu ramo.",cta:"Ver rosas",f:"Rosas",simb:["flor","flor"],luces:0,cnt:()=>cuenta(11,9,"el día de las flores moradas","¡Hoy se regalan flores moradas!","")}
 };
 const pr=new URLSearchParams(location.search).get("temporada");
 const k=pr?(T[pr]?pr:null):Object.keys(T).find(x=>T[x].on);
@@ -808,8 +887,25 @@ if(c.luces&&R&&tb){let b="";const n=Math.ceil(innerWidth/34),cl=["#c0392b","#d9a
 const hi=q(".slide.light .hero-in");if(hi)hi.insertAdjacentHTML("afterbegin",'<span class="temp-tag">'+c.tag+'</span>');
 const pt=q(".petals");if(pt){pt.innerHTML="";for(let i=0;i<12;i++){const s=document.createElement("span");s.className="petal g";s.textContent=c.glifos[i%c.glifos.length];s.style.cssText="--fs:"+(14+(i*5%12))+"px;color:"+c.cols[i%c.cols.length]+";left:"+((i*9+5)%96)+"%;animation-duration:"+(10+i*1.3)+"s;animation-delay:"+(-i*2.1)+"s;--dx:"+((i%2?1:-1)*(30+i*9))+"px";pt.appendChild(s)}}
 const cn=c.cnt(),deco=(p,t)=>'<svg class="deco" style="'+p+'" width="64" height="64" aria-hidden="true"><use href="#'+t+'"/></svg>';
-const ban='<section class="temp-banner" id="temporada">'+deco("left:4%;top:22px",c.simb[0])+deco("right:5%;bottom:22px",c.simb[1])+'<span class="scr">'+c.script+'</span><h2>'+c.h+'</h2><p>'+c.p+'</p><a class="btn" href="#personalizado">'+c.cta+'</a>'+(cn?'<div class="count">'+cn+'</div>':"")+'</section>';
+const ban='<section class="temp-banner" id="temporada">'+deco("left:4%;top:22px",c.simb[0])+deco("right:5%;bottom:22px",c.simb[1])+'<span class="scr">'+c.script+'</span><h2>'+c.h+'</h2><p>'+c.p+'</p><a class="btn" href="#'+(c.f?'catalogo':'personalizado')+'"'+(c.f?' data-f="'+c.f+'"':'')+'>'+c.cta+'</a>'+(cn?'<div class="count">'+cn+'</div>':"")+'</section>';
+document.addEventListener("click",e=>{const a=e.target.closest("[data-f]");if(!a)return;const b=document.querySelector('.filter[data-c="'+a.dataset.f+'"]');if(b)b.click()});
 const ci=q(".cinta")||q(".intro");if(ci)ci.insertAdjacentHTML("afterend",ban);
+})();
+</script>
+<script id="belleza-js">
+(()=>{
+const IC={fb:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8.5V7.2c0-.6.4-.9.9-.9H17V3h-2.7C11.6 3 10 4.7 10 7.1v1.4H7.5V12H10v9h4v-9h2.7l.5-3.5z"/></svg>',ig:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>'};
+document.querySelectorAll(".social a").forEach(a=>{const k=a.href.includes("facebook")?"fb":a.href.includes("instagram")?"ig":null;if(k)a.insertAdjacentHTML("afterbegin",IC[k])});
+if(matchMedia("(hover:hover)").matches&&!matchMedia("(prefers-reduced-motion:reduce)").matches){
+ document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".product");if(!c)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty("--ry",(x*7).toFixed(2)+"deg");c.style.setProperty("--rx",(-y*7).toFixed(2)+"deg")});
+ document.addEventListener("pointerout",e=>{const c=e.target.closest&&e.target.closest(".product");if(c&&!c.contains(e.relatedTarget)){c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")}})}
+})();
+</script>
+<script id="elegancia-js">
+(()=>{
+const g=document.querySelector("#igrid");if(!g||typeof productos==="undefined")return;
+const L=productos.filter(p=>p.nuevo).concat(productos.filter(p=>!p.nuevo)).slice(0,6);
+g.innerHTML=L.map(p=>'<a href="https://www.instagram.com/floreskiora" target="_blank" rel="noopener" aria-label="Ver '+p.nombre+' en Instagram"><img src="'+p.imagen+'" alt="'+p.nombre+'" loading="lazy" onerror="fb(this)"></a>').join("");
 })();
 </script>
 </body>
