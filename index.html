@@ -432,6 +432,13 @@ footer .social a{display:inline-flex;margin:0}
 @media(max-width:820px){.igrid{grid-template-columns:repeat(3,1fr)}.fgrid{grid-template-columns:1fr;text-align:center}footer .social{justify-content:center}.cita{padding:72px 6%}}
 @media(prefers-reduced-motion:no-preference){.scr{animation:foil 7s ease-in-out infinite alternate}.cita .scr,.temp-banner .scr{animation:none}@keyframes foil{to{background-position:100% 0}}}
 </style>
+<style id="ajuste">
+.arches .a1{left:0;top:5%;width:54%;height:88%}
+.arches .a2{right:0;top:0;width:42%;height:54%}
+.arches .a3{right:3%;bottom:0;width:38%;height:42%;border-radius:999px 999px 0 0;border:8px solid var(--cream);box-sizing:border-box}
+.chip.c1{bottom:12%}
+@media(prefers-reduced-motion:no-preference){.slide.on .arches .a3{animation:pop 1s .6s both,bob 6.5s 1.7s ease-in-out infinite}}
+</style>
 </head>
 <body>
 <div id="telon" aria-hidden="true"><img src="imagenes/Kiora.png" alt=""></div>
@@ -615,18 +622,13 @@ const N=(...a)=>({...P(...a),nuevo:true});
 const productos=[
 P("Atardecer Rosado",R,"6 rosas rosadas + 3 gerberas naranjas con centro amarillo, abundante statice morado y nube.",450,"atardecer-rosado.jpg"),
 P("Ramo Eres Mi Sol",R,"2 girasoles + claveles rosados + nubes + follaje verde.",400,"eres-mi-sol.jpg"),
-P("Ramo Cinco Razones Para Amarte",R,"5 rosas rojas + nubes.",250,"cinco-razones-para-amarte.png"),
 P("Ramo Te Quiero Soleado",R,"6 girasoles + 6 rosas + solidago.",800,"te-quiero-soleado.png"),
-P("Ramo Dulce Amanecer",R,"6 rosas rosadas + crisantemos + follaje verde (solidago).",350,"dulce-amanecer.jpg"),
 P("Ramo Dulce Ternura",R,"1 girasol grande + 4 rosas fucsias + astromelias + follaje verde (solidago).",480,"dulce-ternura.jpg"),
-P("Ramo Princesa",R,"5 rosas rosadas + gypsophila.",350,"princesa.JPG"),
 P("Bouquet Pasión Eterna",B,"20 rosas rojas naturales premium + nube natural (gypsophila) + envoltura con bordes blancos + moño de listón + tarjeta personalizada.",550,"bouquet-pasion-eterna.PNG"),
-P("Bouquet Dulce Mix",B,"Mix de chocolates (Kinder Bueno, Twix, Kit Kat, Snickers, etc.) + envoltura premium + listón decorativo + tarjeta personalizada con texto a tu elección.",800,"bouquet-dulce-mix.png"),
-P("Bouquet de Globos Personalizado con Helio",G,"2 globos estrella + globo burbuja con globo dorado por dentro y letras personalizadas + globo plateado + globo dorado + 8 globos rojos.",1600,"bouquet-globos-helio.png"),
 P("Bouquet Dulce Sorpresa",B,"Bouquet de dulces. Personaliza tu detalle y consulta disponibilidad.",700,"bouquet-dulce-sorpresa.PNG"),
 P("Bouquet Esencia",B,"Un detalle floral especial. Consulta opciones y disponibilidad.",600,"bouquet-esencia.PNG"),
 P("Globo Personalizable",G,"Globo personalizado con el mensaje de tu elección. Consulta medidas y disponibilidad.",250,"Globo-personalizable.PNG"),
-P("Ramo de 30 Gerberas",R,"Arreglo de 30 gerberas. Consulta colores y disponibilidad.",1000,"treinta-gerberas.jpg"),
+P("Ramo de 30 Gerberas",R,"30 gerberas fucsia y rosa con gypsophila, en papel rosa y durazno con mariposa dorada.",1000,"ramo-30-gerberas-2.jpg"),
 // Bouquet Encanto Rosado: tres presentaciones independientes para elegir tamaño y precio.
 P("Bouquet Encanto Rosado | Grande",B,"Un hermoso ramo de rosas rosadas y astromelias, acompañado de una delicada envoltura en tonos pastel. Presentación grande. El detalle perfecto para sorprender, expresar cariño y hacer especial cualquier ocasión. Puedes agregar una tarjeta con tu mensaje personalizado. Entregas en Villahermosa, Tabasco.",700,"bouquet-encanto-rosado-detalle.jpg"),
 P("Bouquet Encanto Rosado | Mediano",B,"Un hermoso ramo de rosas rosadas y astromelias, acompañado de una delicada envoltura en tonos pastel. Presentación mediana. El detalle perfecto para sorprender, expresar cariño y hacer especial cualquier ocasión. Puedes agregar una tarjeta con tu mensaje personalizado. Entregas en Villahermosa, Tabasco.",450,"bouquet-encanto-rosado-mediano.jpg"),
@@ -639,14 +641,24 @@ N("Ramo Arcoíris",R,"Gerberas de varios colores con flor fina, en papel crema c
 N("Ramo Primavera Lila",R,"Rosas lavanda con espigas verdes y gypsophila, en papel rosado y blanco con listón morado.",500,"ramo-primavera-lila.jpg"),
 N("Ramo Escarlata",R,"Rosas rojas con gypsophila, en papel negro con borde dorado y tarjeta.",400,"ramo-escarlata.jpg"),
 N("Ramo Rubí",R,"Rosas rojas con alstroemerias rosadas y follaje verde, en papel blanco con borde dorado y listón rojo.",450,"ramo-rubi.jpg"),
+N("Ramo Coral",R,"Rosas rojas y rosadas con alstroemerias naranja y rosa, en papel durazno.",null,"ramo-coral.jpg"),
+N("Ramo Ámbar",R,"Rosas rojas con alstroemerias naranja, en papel esmerilado con borde dorado y tarjeta.",null,"ramo-ambar.jpg"),
+N("Ramo Lirio Rosa",R,"Lirio rosa con rosas fucsia y alstroemerias, en papel rosa y lila con mariposa dorada y listón lila.",null,"ramo-lirio-rosa.jpg"),
+N("Ramo Sol Radiante",R,"Girasoles con eucalipto, solidago y gypsophila, en papel crema.",null,"ramo-sol-radiante.jpg"),
+N("Ramo Rosé",R,"Rosas rosadas con alstroemerias rosa, en papel rosa y crema con listón rosa y tarjeta.",null,"ramo-rose.jpg"),
+N("Ramo Carmín",R,"Rosas rojas con alstroemerias rosadas, en papel blanco con borde dorado.",null,"ramo-carmin.jpg"),
+N("Ramo Primavera Dorada",R,"Un girasol con rosas fucsia y rosadas y alstroemerias amarillas y blancas, con mariposas doradas, en papel blanco con borde dorado.",null,"ramo-primavera-dorada.jpg"),
+N("Ramo Terciopelo",R,"Rosas rojas con alstroemerias blancas y eucalipto, en papel blanco con borde dorado.",null,"ramo-terciopelo.jpg"),
+N("Ramo Medianoche",R,"Rosas rojas con alstroemerias blancas y eucalipto, en papel negro.",null,"ramo-medianoche.jpg"),
+N("Globo Cielo Azul",G,"Globo personalizado con el mensaje de tu elección, con listón y tiras de papel.",null,"globo-cielo-azul.jpg"),
 ];
-const RX=[["Rosas",/\brosas?\b/i,0],["Girasoles",/girasol/i,0],["Gerberas",/gerbera/i,0],["Crisantemos",/crisantemo/i,0],["Lirios",/lirio|azucena/i,0],["Dulces",/chocolate|ferrero|kinder|dulces/i,0],["Globos y regalos",/globo|huacal/i,1]];
+const RX=[["Rosas",/\brosas?\b/i,0],["Girasoles",/girasol/i,0],["Gerberas",/gerbera/i,0],["Crisantemos",/crisantemo/i,0],["Lirios",/lirio|azucena/i,0],["Globos y regalos",/globo|huacal/i,1]];
 productos.forEach(p=>{p.tipos=RX.filter(([,r,n])=>r.test(n?p.nombre+" "+p.descripcion:p.descripcion)).map(x=>x[0]);if(p.categoria===B)p.tipos.push("Bouquets")});
 productos.sort((a,b)=>(a.precio??1e9)-(b.precio??1e9));
 const ORDEN=RX.map(x=>x[0]).concat("Bouquets");
 const FL=[["Rosas",/\brosas?\b/i],["Girasoles",/girasol/i],["Gerberas",/gerbera/i],["Crisantemos",/crisantemo/i],["Lirios",/lirio|azucena/i]];
-productos.forEach(p=>{const m=FL.map(([n,r])=>[n,p.descripcion.search(r)]).filter(x=>x[1]>=0).sort((a,b)=>a[1]-b[1]);p.grupo=m.length?m[0][0]:p.tipos.includes("Dulces")?"Dulces":p.tipos.includes("Globos y regalos")?"Globos y regalos":"Bouquets"});
-const GRUPOS=["Rosas","Girasoles","Gerberas","Crisantemos","Lirios","Dulces","Globos y regalos","Bouquets"],GT={"Dulces":"Dulces y chocolates","Bouquets":"Bouquets especiales","Globos y regalos":"Globos y regalos"};
+productos.forEach(p=>{const m=FL.map(([n,r])=>[n,p.descripcion.search(r)]).filter(x=>x[1]>=0).sort((a,b)=>a[1]-b[1]);p.grupo=m.length?m[0][0]:p.tipos.includes("Globos y regalos")?"Globos y regalos":"Bouquets"});
+const GRUPOS=["Rosas","Girasoles","Gerberas","Crisantemos","Lirios","Globos y regalos","Bouquets"],GT={"Globos y regalos":"Globos y regalos"};
 
 // Si una foto no carga, prueba otras extensiones (png, jpg, jpeg, mayúsculas) antes de ocultarla.
 function fb(i){const E=["png","jpg","jpeg","PNG","JPG","JPEG","webp"],n=+(i.dataset.n||0);if(n>=E.length){i.style.visibility="hidden";return}i.dataset.n=n+1;i.src=i.src.replace(/\.[A-Za-z]+(\?.*)?$/,"."+E[n])}
@@ -751,19 +763,21 @@ const portada=[
 {light:true,t:"Regala flores,<br><span class=\"scr\">regala emociones.</span>",p:"Ramos, bouquets y regalos personalizados para esa persona especial. Cada detalle cuenta una historia."},
 {n:"Ramo Te Quiero Soleado",t:"Para quien<br>es tu sol.",p:"Seis girasoles y seis rosas con solidago, para alegrar su día."},
 {n:"Bouquet Pasión Eterna",t:"Veinte rosas para<br>decirlo todo.",p:"Rosas rojas naturales premium con tarjeta personalizada."},
-{n:"Bouquet Dulce Encanto",t:"Flores y chocolates,<br>en un solo regalo.",p:"Rosas naturales, eucalipto y chocolates Kinder en un mismo bouquet."},
-{n:"Huacal de Amor",t:"Un huacal<br>lleno de amor.",p:"8 rosas rojas en caja de madera, con letrero personalizado y globo de corazón."},
-{n:"Ramo Dulce Amanecer",t:"Suave como<br>un amanecer.",p:"6 rosas rosadas con crisantemos y follaje verde."}
+{n:"Ramo Fucsia Encanto",t:"Un estallido<br>de color.",p:"Gerberas fucsia con flor morada fina, en papel durazno."},
+{n:"Ramo Escarlata",t:"Rosas rojas,<br>elegancia pura.",p:"Rosas rojas con gypsophila, en papel negro con borde dorado."},
+{n:"Ramo Arcoíris",t:"Todos los colores<br>en un ramo.",p:"Gerberas de varios colores, en papel crema con borde dorado."},
+{n:"Ramo Lavanda",t:"Suave como<br>un susurro.",p:"Rosas lila con gypsophila, en cono de papel rosado."}
 ].filter(x=>!x.n||byName(x.n));
 let hi=0,ht;
 const col=`<div class="collage" aria-hidden="true">${["Ramo Coqueta","Ramo Te Quiero Soleado","Ramo Princesa"].filter(byName).map(n=>`<img src="${byName(n).imagen}" alt="" onerror="fb(this)">`).join("")}</div>`;
+const H=[["Ramo Te Quiero Soleado","Ramo Eres Mi Sol"],["Bouquet Pasión Eterna","Ramo Escarlata"],["Ramo Arcoíris","Ramo Fucsia Encanto"]].map(l=>l.find(byName));
 const arco=(n,c)=>byName(n)?`<img class="${c}" src="${byName(n).imagen}" alt="${byName(n).nombre}" onerror="fb(this)">`:"";
 const chip=(n,c)=>byName(n)?`<span class="chip ${c}"><b>${n}</b>${mxn(byName(n).precio)}</span>`:"";
 $("#slides").innerHTML=portada.map((x,i)=>{
   if(x.light)return `<div class="slide light on" aria-hidden="false"><span class="blob"></span><div class="hero-in"><h1>${x.t}</h1><p>${x.p}</p>
   <div class="btns"><a href="#catalogo" class="btn">Ver el catálogo</a><a href="#personalizado" class="btn line">Crear uno a mi gusto</a></div>
   <ul class="facts"><li><b>Entrega en Villahermosa</b>desde $40</li><li><b>Aparta con 50%</b>el resto al entregar</li><li><b>Diseños a tu gusto</b>según tu presupuesto</li></ul></div>
-  <div class="arches" aria-hidden="true">${arco("Ramo Coqueta","a1")}${arco("Ramo Princesa","a2")}${chip("Ramo Coqueta","c1")}${chip("Ramo Princesa","c2")}</div></div>`;
+  <div class="arches" aria-hidden="true">${arco(H[0],"a1")}${arco(H[1],"a2")}${arco(H[2],"a3")}${chip(H[0],"c1")}${chip(H[2],"c2")}</div></div>`;
   const pr=x.n?byName(x.n):null,img=pr?pr.imagen:x.img;
   const tit=i?`<h2>${x.t}</h2>`:`<h1>${x.t}</h1>`;
   return `<div class="slide${i?"":" on"}${pr?" blur":""}" aria-hidden="${i?"true":"false"}">${pr?`<div class="bg" style="--img:url('${img}')"></div>`:`<img class="bgi" src="${img}" alt="" onerror="fb(this)">`}
